@@ -40,15 +40,16 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     #Third party apps
     'rest_framework',
+    'drf_yasg',
     'corsheaders',
     'django.contrib.messages',
     'django.contrib.sessions', 
     'django.contrib.staticfiles',
     #local apps
-    'users',
+    # 'users',
     'products',
-    'reviews',
-    'deals',
+    'blogs'
+    # 'deals',
 ]
 
 MIDDLEWARE = [
