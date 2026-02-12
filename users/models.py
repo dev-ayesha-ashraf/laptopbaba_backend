@@ -2,8 +2,6 @@ from django.db import models
 from django.contrib.auth.models import AbstractUser, BaseUserManager
 from django.utils.translation import gettext_lazy as _
 
-
-
 class CustomUserManager(BaseUserManager):
     """Custom manager for User model with username authentication."""
 
@@ -33,7 +31,7 @@ class User(AbstractUser):
     username = models.CharField(max_length=150, unique=True, blank=False)
     email = models.EmailField(unique=True, blank=False)
     joined_at = models.DateTimeField(auto_now_add=True)
-    is_active = models.BooleanField(default=True)
+    is_active = models.BooleanField(default=True)                                                                  
 
     objects = CustomUserManager()
 

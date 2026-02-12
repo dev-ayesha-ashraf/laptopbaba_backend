@@ -214,8 +214,7 @@ Update user profile (username only).
     "joined_at": "2024-02-11T10:30:00Z"
   }
 }
-```
-
+```                                           
 ---
 
 ## Wishlist Endpoints
